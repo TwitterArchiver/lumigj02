@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552918719440924672",
+    "conversation_id": "2121991356050817418",
+    "created_at": "2026-11-16T06:44:00.000Z",
+    "display_text_range": [
+      9,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T07:44:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122219112961315147"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1799009511333830656",
+          "start": 0,
+          "username": "canmi21"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122219112961315147",
+    "in_reply_to_user_id": "1799009511333830656",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122094645610164320",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@canmi21 我这毕业也会给alumni 但是原域名可以继续使用"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552918719440924672",
+        "conversation_id": "2121991356050817418",
+        "created_at": "2026-11-16T06:44:00.000Z",
+        "display_text_range": [
+          9,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T07:44:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122219112961315147"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1799009511333830656",
+              "start": 0,
+              "username": "canmi21"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122219112961315147",
+        "in_reply_to_user_id": "1799009511333830656",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122094645610164320",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@canmi21 我这毕业也会给alumni 但是原域名可以继续使用"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1799009511333830656",
+        "conversation_id": "2121991356050817418",
+        "created_at": "2026-11-15T22:29:24.000Z",
+        "display_text_range": [
+          10,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T23:29:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122094645610164320"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1552918719440924672",
+              "start": 0,
+              "username": "lumigj02"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122094645610164320",
+        "in_reply_to_user_id": "1552918719440924672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 94,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121991356050817418",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@lumigj02 羡慕死了，不过似乎我们这边是输了 edu 就跳 SSO 登入了，然后还要验证邮箱…\n\nedu 邮箱毕业季就没有了，后面给 alumnus 📮"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "家养猫 @leetfs1\n姐姐 @hoshi_Asuka0089 狗恒 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 4,
+                "username": "leetfs1"
+              },
+              {
+                "end": 32,
+                "start": 16,
+                "username": "hoshi_Asuka0089"
+              },
+              {
+                "end": 47,
+                "start": 36,
+                "username": "xiaoheng22"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MaoJuanQAQ",
+                "end": 23,
+                "expanded_url": "http://t.me/MaoJuanQAQ",
+                "start": 0,
+                "url": "https://t.co/5CRM9NKEu6"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "location": "🍥:联系(尽量tg,推上私信不推送通知)→",
+        "most_recent_tweet_id": "2122219112961315147",
+        "name": "猫卷🏳️‍⚧️｜Lee世界第一可爱！",
+        "pinned_tweet_id": "2113803741560483937",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120794875071533056/urY69Aer_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4671,
+          "following_count": 850,
+          "like_count": 4764,
+          "listed_count": 8,
+          "media_count": 266,
+          "tweet_count": 2160
+        },
+        "url": "https://t.co/5CRM9NKEu6",
+        "username": "lumigj02",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-07T09:24:43.000Z",
+        "description": "猫不错 摸摸 | Rust x JS Ecosystem.\nFrontend x OS x Cloud Developer'\nEmbedded Hardware & SWE 🐈\nhttps://t.co/jCJSpcvGBe #Human\n\nServerless & Nix\nReScript x TS advocate",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 119,
+                "start": 113,
+                "tag": "Human"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/canmimua",
+                "end": 112,
+                "expanded_url": "https://t.me/canmimua",
+                "start": 89,
+                "url": "https://t.co/jCJSpcvGBe"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ill.li",
+                "end": 23,
+                "expanded_url": "https://ill.li",
+                "start": 0,
+                "url": "https://t.co/4w4PKDEyvZ"
+              }
+            ]
+          }
+        },
+        "id": "1799009511333830656",
+        "is_identity_verified": false,
+        "location": "Carolina",
+        "most_recent_tweet_id": "2122161094261346421",
+        "name": "Canmi",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1799009511333830656/1775997843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043309116349915136/HEoWBPua_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2845,
+          "following_count": 165,
+          "like_count": 43205,
+          "listed_count": 19,
+          "media_count": 1680,
+          "tweet_count": 8308
+        },
+        "url": "https://t.co/4w4PKDEyvZ",
+        "username": "canmi21",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

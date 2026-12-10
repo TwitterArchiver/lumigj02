@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124062853556776960",
+        "3_2124062853548412928"
+      ]
+    },
+    "author_id": "1552918719440924672",
+    "conversation_id": "2124062982133182930",
+    "created_at": "2026-11-21T08:50:52.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T09:50:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124062982133182930"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/SNNM1bdosv",
+          "end": 32,
+          "expanded_url": "https://x.com/lumigj02/status/2124062982133182930/photo/1",
+          "media_key": "3_2124062853556776960",
+          "start": 9,
+          "url": "https://t.co/SNNM1bdosv"
+        },
+        {
+          "display_url": "pic.x.com/SNNM1bdosv",
+          "end": 32,
+          "expanded_url": "https://x.com/lumigj02/status/2124062982133182930/photo/2",
+          "media_key": "3_2124062853548412928",
+          "start": 9,
+          "url": "https://t.co/SNNM1bdosv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124062982133182930",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2124062853556776960"
+      },
+      {
+        "media_key": "3_2124062853548412928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "other",
+    "text": "猫卷摸小黑面包猫 https://t.co/SNNM1bdosv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2124062853556776960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXov6VrasAAE3dB.jpg",
+        "width": 1620
+      },
+      {
+        "height": 1620,
+        "media_key": "3_2124062853548412928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXov6VpbEAAg29B.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124062853556776960",
+            "3_2124062853548412928"
+          ]
+        },
+        "author_id": "1552918719440924672",
+        "conversation_id": "2124062982133182930",
+        "created_at": "2026-11-21T08:50:52.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T09:50:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124062982133182930"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SNNM1bdosv",
+              "end": 32,
+              "expanded_url": "https://x.com/lumigj02/status/2124062982133182930/photo/1",
+              "media_key": "3_2124062853556776960",
+              "start": 9,
+              "url": "https://t.co/SNNM1bdosv"
+            },
+            {
+              "display_url": "pic.x.com/SNNM1bdosv",
+              "end": 32,
+              "expanded_url": "https://x.com/lumigj02/status/2124062982133182930/photo/2",
+              "media_key": "3_2124062853548412928",
+              "start": 9,
+              "url": "https://t.co/SNNM1bdosv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124062982133182930",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124062853556776960"
+          },
+          {
+            "media_key": "3_2124062853548412928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "猫卷摸小黑面包猫 https://t.co/SNNM1bdosv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "傻子猫⬆️\n聪明猫➡️@leetfs1\n- - - \n姐姐@hoshi_asuka0089 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 11,
+                "username": "leetfs1"
+              },
+              {
+                "end": 45,
+                "start": 29,
+                "username": "hoshi_asuka0089"
+              },
+              {
+                "end": 57,
+                "start": 46,
+                "username": "xiaoheng22"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124062982133182930",
+        "name": "猫卷🏳️‍⚧️｜Lee世界第一可爱！",
+        "pinned_tweet_id": "2113803741560483937",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120794875071533056/urY69Aer_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4680,
+          "following_count": 848,
+          "like_count": 4801,
+          "listed_count": 8,
+          "media_count": 271,
+          "tweet_count": 2211
+        },
+        "url": "",
+        "username": "lumigj02",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

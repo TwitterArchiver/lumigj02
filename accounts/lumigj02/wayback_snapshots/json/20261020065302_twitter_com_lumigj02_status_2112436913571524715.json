@@ -1,0 +1,491 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552918719440924672",
+    "conversation_id": "2112344325053137007",
+    "created_at": "2026-10-20T06:53:02.000Z",
+    "display_text_range": [
+      37,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T07:53:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112436913571524715"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "177260583",
+          "start": 0,
+          "username": "kylebroesch"
+        },
+        {
+          "end": 25,
+          "id": "1878595268255297537",
+          "start": 13,
+          "username": "NeoFreeBird"
+        },
+        {
+          "end": 36,
+          "id": "2023606533255540736",
+          "start": 26,
+          "username": "orionblur"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112436913571524715",
+    "in_reply_to_user_id": "177260583",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112347543950479861",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kylebroesch @NeoFreeBird @orionblur same here"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552918719440924672",
+        "conversation_id": "2112344325053137007",
+        "created_at": "2026-10-20T06:53:02.000Z",
+        "display_text_range": [
+          37,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T07:53:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112436913571524715"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "177260583",
+              "start": 0,
+              "username": "kylebroesch"
+            },
+            {
+              "end": 25,
+              "id": "1878595268255297537",
+              "start": 13,
+              "username": "NeoFreeBird"
+            },
+            {
+              "end": 36,
+              "id": "2023606533255540736",
+              "start": 26,
+              "username": "orionblur"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112436913571524715",
+        "in_reply_to_user_id": "177260583",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112347543950479861",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kylebroesch @NeoFreeBird @orionblur same here"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "177260583",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10044903039",
+              "name": "Apple - iOS"
+            }
+          }
+        ],
+        "conversation_id": "2112344325053137007",
+        "created_at": "2026-10-20T00:57:54.000Z",
+        "display_text_range": [
+          24,
+          181
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T01:57:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112347543950479861"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1878595268255297537",
+              "start": 0,
+              "username": "NeoFreeBird"
+            },
+            {
+              "end": 23,
+              "id": "2023606533255540736",
+              "start": 13,
+              "username": "orionblur"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112347543950479861",
+        "in_reply_to_user_id": "1878595268255297537",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 391,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112344325053137007",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NeoFreeBird @orionblur Anybody else having problems with everything loading super slow on 7.2? Tried it with a fresh install too but same result. 7.1.1 works fine. iOS 26.2/Feather"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "老婆 @leetfs1\n姐姐 @hoshi_Asuka0089 狗恒 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 3,
+                "username": "leetfs1"
+              },
+              {
+                "end": 31,
+                "start": 15,
+                "username": "hoshi_Asuka0089"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "xiaoheng22"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MaoJuanQAQ",
+                "end": 23,
+                "expanded_url": "http://t.me/MaoJuanQAQ",
+                "start": 0,
+                "url": "https://t.co/5CRM9NKEu6"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "location": "🍥：私信/联系→",
+        "most_recent_tweet_id": "2112436913571524715",
+        "name": "猫卷",
+        "pinned_tweet_id": "2108558682804121865",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111764407814696961/N-w_8TiF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4559,
+          "following_count": 843,
+          "like_count": 4656,
+          "listed_count": 8,
+          "media_count": 243,
+          "tweet_count": 1960
+        },
+        "url": "https://t.co/5CRM9NKEu6",
+        "username": "lumigj02",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-08-11T17:39:23.000Z",
+        "description": "",
+        "id": "177260583",
+        "is_identity_verified": false,
+        "location": "Orlando, FL",
+        "most_recent_tweet_id": "2112347543950479861",
+        "name": "Kyle Broesch",
+        "pinned_tweet_id": "809152148575584260",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/832298317593849856/ZQJuREZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 257,
+          "following_count": 862,
+          "like_count": 18337,
+          "listed_count": 4,
+          "media_count": 493,
+          "tweet_count": 12875
+        },
+        "url": "",
+        "username": "kylebroesch",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-13T00:09:57.000Z",
+        "description": "A modified Twitter/X app for iOS/iPadOS that reverts branding, removes ads, unlocks premium features and more. Made by @actuallyaridan, @orionblur and @nyaathea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 134,
+                "start": 119,
+                "username": "actuallyaridan"
+              },
+              {
+                "end": 146,
+                "start": 136,
+                "username": "orionblur"
+              },
+              {
+                "end": 160,
+                "start": 151,
+                "username": "nyaathea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "neofreebird.com",
+                "end": 23,
+                "expanded_url": "https://neofreebird.com",
+                "start": 0,
+                "url": "https://t.co/peqjgnnLkA"
+              }
+            ]
+          }
+        },
+        "id": "1878595268255297537",
+        "is_identity_verified": false,
+        "location": "everywhere",
+        "most_recent_tweet_id": "2112344335840903596",
+        "name": "NeoFreeBird",
+        "pinned_tweet_id": "2109098937235767700",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878595268255297537/1755453861",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1957141456268730368/XDfjuaUV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4315,
+          "following_count": 18,
+          "like_count": 211,
+          "listed_count": 12,
+          "media_count": 77,
+          "tweet_count": 581
+        },
+        "url": "https://t.co/peqjgnnLkA",
+        "username": "NeoFreeBird",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-17T03:52:59.000Z",
+        "description": "18-year-old studying CS+Stats!\n\nWorking on @NeoFreeBird\n\nSupport me: https://t.co/vHyfBoAjpK",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 43,
+                "username": "NeoFreeBird"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ko-fi.com/orionblur",
+                "end": 92,
+                "expanded_url": "https://ko-fi.com/orionblur",
+                "start": 69,
+                "url": "https://t.co/vHyfBoAjpK"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "orionblur.com",
+                "end": 23,
+                "expanded_url": "https://orionblur.com",
+                "start": 0,
+                "url": "https://t.co/IHBwmnttMv"
+              }
+            ]
+          }
+        },
+        "id": "2023606533255540736",
+        "is_identity_verified": false,
+        "location": "🇨🇦",
+        "most_recent_tweet_id": "2112434130386575462",
+        "name": "OrionBlur",
+        "pinned_tweet_id": "2109141096257503408",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023606533255540736/1774823221",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038382406072414208/iIvNyFCa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 518,
+          "following_count": 222,
+          "like_count": 57287,
+          "listed_count": 3,
+          "media_count": 90,
+          "tweet_count": 3066
+        },
+        "url": "https://t.co/IHBwmnttMv",
+        "username": "orionblur",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

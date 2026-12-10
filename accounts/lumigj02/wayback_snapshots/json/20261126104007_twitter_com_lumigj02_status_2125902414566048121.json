@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552918719440924672",
+    "conversation_id": "2125902414566048121",
+    "created_at": "2026-11-26T10:40:07.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T11:40:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125902414566048121"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/leetfs1/status…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/leetfs1/status/2124812122257605076",
+          "start": 14,
+          "url": "https://t.co/oZPHnnixV0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125902414566048121",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124812122257605076",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "喜报：\n猫卷要吃上软饭了🥰 https://t.co/oZPHnnixV0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1194,
+        "media_key": "3_2124811757462208512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzZCSIbwAA-JjT.jpg",
+        "width": 882
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552918719440924672",
+        "conversation_id": "2125902414566048121",
+        "created_at": "2026-11-26T10:40:07.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T11:40:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125902414566048121"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/leetfs1/status…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/leetfs1/status/2124812122257605076",
+              "start": 14,
+              "url": "https://t.co/oZPHnnixV0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125902414566048121",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124812122257605076",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "喜报：\n猫卷要吃上软饭了🥰 https://t.co/oZPHnnixV0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124811757462208512"
+          ]
+        },
+        "author_id": "1167792264795394048",
+        "conversation_id": "2124812122257605076",
+        "created_at": "2026-11-23T10:27:41.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T11:27:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124812122257605076"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vwx3UfHhvD",
+              "end": 85,
+              "expanded_url": "https://x.com/leetfs1/status/2124812122257605076/photo/1",
+              "media_key": "3_2124811757462208512",
+              "start": 62,
+              "url": "https://t.co/vwx3UfHhvD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124812122257605076",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124811757462208512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 104,
+          "impression_count": 83676,
+          "like_count": 438,
+          "quote_count": 6,
+          "reply_count": 62,
+          "retweet_count": 27
+        },
+        "reply_settings": "everyone",
+        "text": "应届生求捞捞，主要方向为操作系统、编译器相关方向，前后端及 CI/CD 也做过。\n\n优先remote，北京，成都，大连等地 https://t.co/vwx3UfHhvD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "🥺❤️ @leetfs1\n- - -\nSolution Architect\n- - -\n@hoshi_asuka0089 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 4,
+                "username": "leetfs1"
+              },
+              {
+                "end": 60,
+                "start": 44,
+                "username": "hoshi_asuka0089"
+              },
+              {
+                "end": 72,
+                "start": 61,
+                "username": "xiaoheng22"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125902414566048121",
+        "name": "Lee家的傻子猫卷！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120794875071533056/urY69Aer_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4685,
+          "following_count": 851,
+          "like_count": 4802,
+          "listed_count": 8,
+          "media_count": 4,
+          "tweet_count": 21
+        },
+        "url": "",
+        "username": "lumigj02",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-31T13:32:39.000Z",
+        "description": "老婆 @lumigj02 | Member of @MtFwiki & @RLEwiki & @AB_aboutTrans | Intern at https://t.co/dkwoFb9hyL | Love RISC-V | Trans ally 🏳️‍⚧️ | They/Them",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 3,
+                "username": "lumigj02"
+              },
+              {
+                "end": 33,
+                "start": 25,
+                "username": "MtFwiki"
+              },
+              {
+                "end": 44,
+                "start": 36,
+                "username": "RLEwiki"
+              },
+              {
+                "end": 61,
+                "start": 47,
+                "username": "AB_aboutTrans"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "is.cas.cn",
+                "end": 97,
+                "expanded_url": "http://is.cas.cn",
+                "start": 74,
+                "url": "https://t.co/dkwoFb9hyL"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "leetfs.com",
+                "end": 23,
+                "expanded_url": "https://leetfs.com/",
+                "start": 0,
+                "url": "https://t.co/US8IASVs7i"
+              }
+            ]
+          }
+        },
+        "id": "1167792264795394048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125624699342438609",
+        "name": "Lee🏳️‍⚧️｜猫卷世界第一可爱！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1167792264795394048/1755374726",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120815015511179265/za84uRhy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4950,
+          "following_count": 2228,
+          "like_count": 3060,
+          "listed_count": 22,
+          "media_count": 1055,
+          "tweet_count": 6491
+        },
+        "url": "https://t.co/US8IASVs7i",
+        "username": "leetfs1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

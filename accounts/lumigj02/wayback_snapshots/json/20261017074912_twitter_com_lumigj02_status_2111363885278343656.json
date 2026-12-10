@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552918719440924672",
+    "conversation_id": "2111354652012765634",
+    "created_at": "2026-10-17T07:49:12.000Z",
+    "display_text_range": [
+      15,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T08:49:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111363885278343656"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1692126794055647232",
+          "start": 0,
+          "username": "QuantumTransf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111363885278343656",
+    "in_reply_to_user_id": "1692126794055647232",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111354652012765634",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@QuantumTransf 会更费token嘛"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552918719440924672",
+        "conversation_id": "2111354652012765634",
+        "created_at": "2026-10-17T07:49:12.000Z",
+        "display_text_range": [
+          15,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T08:49:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111363885278343656"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1692126794055647232",
+              "start": 0,
+              "username": "QuantumTransf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111363885278343656",
+        "in_reply_to_user_id": "1692126794055647232",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111354652012765634",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@QuantumTransf 会更费token嘛"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1692126794055647232",
+        "conversation_id": "2111354652012765634",
+        "created_at": "2026-10-17T07:12:30.000Z",
+        "display_text_range": [
+          0,
+          169
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T08:12:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111354652012765634"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111354652012765634",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "github.com/tommy0103/obel…",
+                "end": 211,
+                "expanded_url": "https://github.com/tommy0103/obelisk",
+                "start": 188,
+                "url": "https://t.co/TJlm8kUWrB"
+              },
+              {
+                "display_url": "obelisk.antinomie.org/blog/",
+                "end": 614,
+                "expanded_url": "https://obelisk.antinomie.org/blog/",
+                "start": 591,
+                "url": "https://t.co/gnDAoZVfYj"
+              }
+            ]
+          },
+          "text": "还是来正式宣传一下！昨天在 GOSIM 没讲尽兴的东西（\n\n我们做了 Obelisk，一个让 Coding Agent 能够检索自己所有历史 Session 的开源 Infra\n它可以追溯一段代码为什么这样写、接手另一个 Agent 的任务，甚至研究过去两个月的开发历史，重新梳理整个项目的架构演进\n而我们没有使用任何 Embedding 或向量数据库\n\n🔗 GitHub: https://t.co/TJlm8kUWrB\n\n为什么已经有那么多 Agent Memory 产品，我们还要做一个？\n\n因为我们觉得，传统 Memory 可能从一开始就搞错了问题：\n\n为什么要让模型在过去，决定未来需要记住什么？\n\n预先提取的 Memory 不仅会丢失原始语境，还可能让 Agent 把局部结论当成普遍事实\n\n我们的思路是：与其让 Agent 记住过去的结论，不如让它有能力重新研究过去\n\n技术上也很简单：我们放弃了 Embedding 和向量数据库，使用 BM25 / FTS + Code Mode，让 Agent 自己搜索、阅读、验证历史\n\n实际效果比想象中有趣：从追溯代码设计、跨任务 Handoff，到生成 Roadmap，甚至复盘过去一两个月的架构决策，都可以完成\n\n部分 Benchmark 上的表现也优于 Mem0，我们还在寻找更有说服力的评测方式\n\n更完整的技术讨论：\nhttps://t.co/gnDAoZVfYj\n\n欢迎来玩，也欢迎挑战我们的设计！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 883,
+          "like_count": 24,
+          "quote_count": 3,
+          "reply_count": 6,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "还是来正式宣传一下！昨天在 GOSIM 没讲尽兴的东西（\n\n我们做了 Obelisk，一个让 Coding Agent 能够检索自己所有历史 Session 的开源 Infra\n它可以追溯一段代码为什么这样写、接手另一个 Agent 的任务，甚至研究过去两个月的开发历史，重新梳理整个项目的架构演进\n而我们没有使用任何 Embedding"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "猫卷有点是死猫了\n老婆 @leetfs1 姐姐 @hoshi_Asuka0089 狗恒 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "leetfs1"
+              },
+              {
+                "end": 40,
+                "start": 24,
+                "username": "hoshi_Asuka0089"
+              },
+              {
+                "end": 55,
+                "start": 44,
+                "username": "xiaoheng22"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MaoJuanQAQ",
+                "end": 23,
+                "expanded_url": "http://t.me/MaoJuanQAQ",
+                "start": 0,
+                "url": "https://t.co/5CRM9NKEu6"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "location": "🍥：私信/联系→",
+        "most_recent_tweet_id": "2111363885278343656",
+        "name": "猫卷",
+        "pinned_tweet_id": "2108558682804121865",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110563896163741696/AojR1bKS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4548,
+          "following_count": 841,
+          "like_count": 4634,
+          "listed_count": 9,
+          "media_count": 240,
+          "tweet_count": 1926
+        },
+        "url": "https://t.co/5CRM9NKEu6",
+        "username": "lumigj02",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T10:52:09.000Z",
+        "description": "ex @Dify_ai | Building Myrio | ACMer & Computer Science Enthusiast | Lesbian | 💖love maimai & 📝writing | 🐱Catgirl | 💝I'll always be with you.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 3,
+                "username": "Dify_ai"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/tommy0103/obel…",
+                "end": 23,
+                "expanded_url": "http://github.com/tommy0103/obelisk",
+                "start": 0,
+                "url": "https://t.co/WB3ynJKHt9"
+              }
+            ]
+          }
+        },
+        "id": "1692126794055647232",
+        "is_identity_verified": false,
+        "location": "Shibuya-ku, Tokyo",
+        "most_recent_tweet_id": "2111360897402994816",
+        "name": "Yuu💖",
+        "pinned_tweet_id": "2020909686434955672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692126794055647232/1728683032",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999276127014256644/c3JQXTfM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5731,
+          "following_count": 526,
+          "like_count": 34224,
+          "listed_count": 40,
+          "media_count": 790,
+          "tweet_count": 9877
+        },
+        "url": "https://t.co/WB3ynJKHt9",
+        "username": "QuantumTransf",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

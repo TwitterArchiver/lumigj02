@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552918719440924672",
+    "conversation_id": "2113525368678433223",
+    "created_at": "2026-10-23T08:26:36.000Z",
+    "display_text_range": [
+      14,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T09:26:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113547627703030062"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1363090571397451778",
+          "start": 0,
+          "username": "MinusZeroQwQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113547627703030062",
+    "in_reply_to_user_id": "1363090571397451778",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113525368678433223",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MinusZeroQwQ 看到了比dead prof和best retards更雷霆震撼的东西"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3018,
+        "media_key": "3_2113525353167863808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVTAHFtaQAA8Had.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552918719440924672",
+        "conversation_id": "2113525368678433223",
+        "created_at": "2026-10-23T08:26:36.000Z",
+        "display_text_range": [
+          14,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T09:26:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113547627703030062"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1363090571397451778",
+              "start": 0,
+              "username": "MinusZeroQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113547627703030062",
+        "in_reply_to_user_id": "1363090571397451778",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113525368678433223",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MinusZeroQwQ 看到了比dead prof和best retards更雷霆震撼的东西"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113525353167863808"
+          ]
+        },
+        "author_id": "1363090571397451778",
+        "conversation_id": "2113525368678433223",
+        "created_at": "2026-10-23T06:58:09.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T07:58:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113525368678433223"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HjY9f7CIH7",
+              "end": 45,
+              "expanded_url": "https://x.com/MinusZeroQwQ/status/2113525368678433223/photo/1",
+              "media_key": "3_2113525353167863808",
+              "start": 22,
+              "url": "https://t.co/HjY9f7CIH7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113525368678433223",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113525353167863808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 153,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "本月闯的最大的祸来了\nwait a sex https://t.co/HjY9f7CIH7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "老婆 @leetfs1\n姐姐 @hoshi_Asuka0089 狗恒 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 3,
+                "username": "leetfs1"
+              },
+              {
+                "end": 31,
+                "start": 15,
+                "username": "hoshi_Asuka0089"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "xiaoheng22"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MaoJuanQAQ",
+                "end": 23,
+                "expanded_url": "http://t.me/MaoJuanQAQ",
+                "start": 0,
+                "url": "https://t.co/5CRM9NKEu6"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "location": "🍥：私信/联系→",
+        "most_recent_tweet_id": "2113547627703030062",
+        "name": "猫卷",
+        "pinned_tweet_id": "2108558682804121865",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111764407814696961/N-w_8TiF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4572,
+          "following_count": 839,
+          "like_count": 4677,
+          "listed_count": 8,
+          "media_count": 245,
+          "tweet_count": 1988
+        },
+        "url": "https://t.co/5CRM9NKEu6",
+        "username": "lumigj02",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-20T11:38:20.000Z",
+        "description": "若还想与我相见,就来我的梦里边| 04MTX| 搞中文vocaloid的 | 一般路过阴暗b，这里平时大概会发一些日常 | 大概可能会有NSFW? | 大概偶尔会发一些业余无线电，以及请不要因为无线电关注我 | 如果你认出来我的其他平台账号也请不要说破哦 |\n@WSGM233",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 138,
+                "start": 130,
+                "username": "WSGM233"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yuluoxk.moe",
+                "end": 23,
+                "expanded_url": "https://yuluoxk.moe/",
+                "start": 0,
+                "url": "https://t.co/M2DKsZREnv"
+              }
+            ]
+          }
+        },
+        "id": "1363090571397451778",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113525368678433223",
+        "name": "Yuluoxk",
+        "pinned_tweet_id": "2110774575093170241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1363090571397451778/1721829480",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101682329479786496/cRrad1uy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 710,
+          "following_count": 441,
+          "like_count": 14952,
+          "listed_count": 0,
+          "media_count": 479,
+          "tweet_count": 1739
+        },
+        "url": "https://t.co/M2DKsZREnv",
+        "username": "MinusZeroQwQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

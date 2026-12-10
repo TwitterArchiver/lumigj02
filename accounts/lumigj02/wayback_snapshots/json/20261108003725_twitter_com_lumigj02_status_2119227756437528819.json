@@ -1,0 +1,404 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552918719440924672",
+    "conversation_id": "2119023500388418000",
+    "created_at": "2026-11-08T00:37:25.000Z",
+    "display_text_range": [
+      38,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T01:37:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119227756437528819"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1167792264795394048",
+          "start": 0,
+          "username": "leetfs1"
+        },
+        {
+          "end": 22,
+          "id": "1319578357395156993",
+          "start": 9,
+          "username": "yoshino_2333"
+        },
+        {
+          "end": 37,
+          "id": "1679740234970300419",
+          "start": 23,
+          "username": "zip_explosion"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119227756437528819",
+    "in_reply_to_user_id": "1167792264795394048",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119221773107601760",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@leetfs1 @yoshino_2333 @zip_explosion 喂你吃红油抄手！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552918719440924672",
+        "conversation_id": "2119023500388418000",
+        "created_at": "2026-11-08T00:37:25.000Z",
+        "display_text_range": [
+          38,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T01:37:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119227756437528819"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1167792264795394048",
+              "start": 0,
+              "username": "leetfs1"
+            },
+            {
+              "end": 22,
+              "id": "1319578357395156993",
+              "start": 9,
+              "username": "yoshino_2333"
+            },
+            {
+              "end": 37,
+              "id": "1679740234970300419",
+              "start": 23,
+              "username": "zip_explosion"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119227756437528819",
+        "in_reply_to_user_id": "1167792264795394048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119221773107601760",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@leetfs1 @yoshino_2333 @zip_explosion 喂你吃红油抄手！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1167792264795394048",
+        "conversation_id": "2119023500388418000",
+        "created_at": "2026-11-08T00:13:38.000Z",
+        "display_text_range": [
+          39,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T01:13:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119221773107601760"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1552918719440924672",
+              "start": 0,
+              "username": "lumigj02"
+            },
+            {
+              "end": 23,
+              "id": "1319578357395156993",
+              "start": 10,
+              "username": "yoshino_2333"
+            },
+            {
+              "end": 38,
+              "id": "1679740234970300419",
+              "start": 24,
+              "username": "zip_explosion"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119221773107601760",
+        "in_reply_to_user_id": "1552918719440924672",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119206082279305354",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lumigj02 @yoshino_2333 @zip_explosion 喂我awa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "家养老婆猫 @leetfs1\n姐姐 @hoshi_Asuka0089 狗恒 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "leetfs1"
+              },
+              {
+                "end": 34,
+                "start": 18,
+                "username": "hoshi_Asuka0089"
+              },
+              {
+                "end": 49,
+                "start": 38,
+                "username": "xiaoheng22"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MaoJuanQAQ",
+                "end": 23,
+                "expanded_url": "http://t.me/MaoJuanQAQ",
+                "start": 0,
+                "url": "https://t.co/5CRM9NKEu6"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "location": "🍥:联系(尽量tg,推上私信不推送通知)→",
+        "most_recent_tweet_id": "2119227756437528819",
+        "name": "猫卷🏳️‍⚧️｜Lee世界第一可爱！",
+        "pinned_tweet_id": "2113803741560483937",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111764407814696961/N-w_8TiF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4637,
+          "following_count": 846,
+          "like_count": 4737,
+          "listed_count": 8,
+          "media_count": 259,
+          "tweet_count": 2060
+        },
+        "url": "https://t.co/5CRM9NKEu6",
+        "username": "lumigj02",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-31T13:32:39.000Z",
+        "description": "老婆 @lumigj02 | Member of @MtFwiki & @RLEwiki & @AB_aboutTrans | Intern at https://t.co/dkwoFb9hyL | Love RISC-V | Trans ally 🏳️‍⚧️ | They/Them",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 3,
+                "username": "lumigj02"
+              },
+              {
+                "end": 33,
+                "start": 25,
+                "username": "MtFwiki"
+              },
+              {
+                "end": 44,
+                "start": 36,
+                "username": "RLEwiki"
+              },
+              {
+                "end": 61,
+                "start": 47,
+                "username": "AB_aboutTrans"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "is.cas.cn",
+                "end": 97,
+                "expanded_url": "http://is.cas.cn",
+                "start": 74,
+                "url": "https://t.co/dkwoFb9hyL"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "leetfs.com",
+                "end": 23,
+                "expanded_url": "https://leetfs.com/",
+                "start": 0,
+                "url": "https://t.co/US8IASVs7i"
+              }
+            ]
+          }
+        },
+        "id": "1167792264795394048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119221773107601760",
+        "name": "Lee🏳️‍⚧️｜猫卷世界第一可爱！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1167792264795394048/1755374726",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028353368008339456/o3OhBxWk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4764,
+          "following_count": 2224,
+          "like_count": 2871,
+          "listed_count": 22,
+          "media_count": 1041,
+          "tweet_count": 6403
+        },
+        "url": "https://t.co/US8IASVs7i",
+        "username": "leetfs1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-10-23T09:56:17.000Z",
+        "description": "大一 | 希望成为一个有趣、独特的人 | Frontend/ReactNative Developer | AI 拉屎督察官 | Tweets in EN/CN\n\n「I love the world and everything in it.」",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/roitium",
+                "end": 23,
+                "expanded_url": "https://github.com/roitium",
+                "start": 0,
+                "url": "https://t.co/z8BZ98SA9U"
+              }
+            ]
+          }
+        },
+        "id": "1319578357395156993",
+        "is_identity_verified": false,
+        "location": "你的电脑",
+        "most_recent_tweet_id": "2119216515883082213",
+        "name": "Yoshino233",
+        "pinned_tweet_id": "2086658175890260182",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1319578357395156993/1791216871",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115641085980766208/hwQy8QIg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2896,
+          "following_count": 738,
+          "like_count": 30559,
+          "listed_count": 4,
+          "media_count": 1233,
+          "tweet_count": 17747
+        },
+        "url": "https://t.co/z8BZ98SA9U",
+        "username": "yoshino_2333",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-14T06:31:06.000Z",
+        "description": "笑容都去哪里了呢……\n\n忧郁中，少话",
+        "id": "1679740234970300419",
+        "is_identity_verified": false,
+        "location": "Tokyo",
+        "most_recent_tweet_id": "2119079050790699419",
+        "name": "傲娇小有咲✘",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1679740234970300419/1777056523",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078915148836962304/gs5IhHob_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 113,
+          "like_count": 161,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 107
+        },
+        "url": "",
+        "username": "zip_explosion",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

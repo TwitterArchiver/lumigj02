@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552918719440924672",
+    "conversation_id": "2123708848217420254",
+    "created_at": "2026-11-20T09:23:40.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T10:23:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123708848217420254"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lumigj02/statu…",
+          "end": 61,
+          "expanded_url": "https://twitter.com/lumigj02/status/2107657745638084629",
+          "start": 38,
+          "url": "https://t.co/QxOIrdr6LZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123708848217420254",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107657745638084629",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "本期depo monat，已全部拼车 + 采购完毕\n大概下周晚点可以发 ~ https://t.co/QxOIrdr6LZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2107656012773912576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT_l-g4a8AAUndx.jpg",
+        "width": 1287
+      },
+      {
+        "height": 1079,
+        "media_key": "3_2107657737744293888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT_ni65aIAAoPF_.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552918719440924672",
+        "conversation_id": "2123708848217420254",
+        "created_at": "2026-11-20T09:23:40.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T10:23:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123708848217420254"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lumigj02/statu…",
+              "end": 61,
+              "expanded_url": "https://twitter.com/lumigj02/status/2107657745638084629",
+              "start": 38,
+              "url": "https://t.co/QxOIrdr6LZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123708848217420254",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107657745638084629",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "本期depo monat，已全部拼车 + 采购完毕\n大概下周晚点可以发 ~ https://t.co/QxOIrdr6LZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107656012773912576",
+            "3_2107657737744293888"
+          ]
+        },
+        "author_id": "1552918719440924672",
+        "conversation_id": "2107657745638084629",
+        "created_at": "2026-10-07T02:22:19.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T03:15:28.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107656021959376920",
+          "2107657745638084629"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vrR9ehPZ84",
+              "end": 74,
+              "expanded_url": "https://x.com/lumigj02/status/2107657745638084629/photo/1",
+              "media_key": "3_2107656012773912576",
+              "start": 51,
+              "url": "https://t.co/vrR9ehPZ84"
+            },
+            {
+              "display_url": "pic.x.com/vrR9ehPZ84",
+              "end": 74,
+              "expanded_url": "https://x.com/lumigj02/status/2107657745638084629/photo/2",
+              "media_key": "3_2107657737744293888",
+              "start": 51,
+              "url": "https://t.co/vrR9ehPZ84"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107657745638084629",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107656012773912576"
+          },
+          {
+            "media_key": "3_2107657737744293888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 27108,
+          "like_count": 82,
+          "quote_count": 2,
+          "reply_count": 17,
+          "retweet_count": 2
+        },
+        "reply_settings": "other",
+        "text": "有人想要这个吗（歪头\n感觉刚好可以7天一瓶，或许可以代替日雌，成本上也合适\n可以拼团一起，免费帮带～ https://t.co/vrR9ehPZ84"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "傻子猫⬆️\n聪明猫➡️@leetfs1\n- - - \n姐姐@hoshi_asuka0089",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 11,
+                "username": "leetfs1"
+              },
+              {
+                "end": 45,
+                "start": 29,
+                "username": "hoshi_asuka0089"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MaoJuanQAQ",
+                "end": 23,
+                "expanded_url": "http://t.me/MaoJuanQAQ",
+                "start": 0,
+                "url": "https://t.co/5CRM9NKEu6"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "location": "🍥:联系(尽量tg)→",
+        "most_recent_tweet_id": "2123708848217420254",
+        "name": "猫卷🏳️‍⚧️｜Lee世界第一可爱！",
+        "pinned_tweet_id": "2113803741560483937",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120794875071533056/urY69Aer_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4677,
+          "following_count": 849,
+          "like_count": 4796,
+          "listed_count": 8,
+          "media_count": 268,
+          "tweet_count": 2206
+        },
+        "url": "https://t.co/5CRM9NKEu6",
+        "username": "lumigj02",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

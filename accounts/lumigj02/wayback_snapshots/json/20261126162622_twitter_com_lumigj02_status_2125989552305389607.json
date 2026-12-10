@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552918719440924672",
+    "conversation_id": "2125798412910264712",
+    "created_at": "2026-11-26T16:26:22.000Z",
+    "display_text_range": [
+      11,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T17:26:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125989552305389607"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1135593201660825601",
+          "start": 0,
+          "username": "oii0v0iio"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125989552305389607",
+    "in_reply_to_user_id": "1135593201660825601",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125803965157720167",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@oii0v0iio 我不是学霸，我真的想开网约车"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552918719440924672",
+        "conversation_id": "2125798412910264712",
+        "created_at": "2026-11-26T16:26:22.000Z",
+        "display_text_range": [
+          11,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T17:26:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125989552305389607"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1135593201660825601",
+              "start": 0,
+              "username": "oii0v0iio"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125989552305389607",
+        "in_reply_to_user_id": "1135593201660825601",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125803965157720167",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@oii0v0iio 我不是学霸，我真的想开网约车"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1135593201660825601",
+        "conversation_id": "2125798412910264712",
+        "created_at": "2026-11-26T04:08:55.000Z",
+        "display_text_range": [
+          10,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T05:08:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125803965157720167"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1552918719440924672",
+              "start": 0,
+              "username": "lumigj02"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125803965157720167",
+        "in_reply_to_user_id": "1552918719440924672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 34,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125798412910264712",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lumigj02 你这就像小学学霸同学命题作文《我的梦想》写的是想成为一名网管"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "🥺❤️ @leetfs1\n- - -\nSolution Architect\n- - -\n@hoshi_asuka0089 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 4,
+                "username": "leetfs1"
+              },
+              {
+                "end": 60,
+                "start": 44,
+                "username": "hoshi_asuka0089"
+              },
+              {
+                "end": 72,
+                "start": 61,
+                "username": "xiaoheng22"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125989552305389607",
+        "name": "Lee家的傻子猫卷！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120794875071533056/urY69Aer_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4697,
+          "following_count": 851,
+          "like_count": 4808,
+          "listed_count": 8,
+          "media_count": 5,
+          "tweet_count": 29
+        },
+        "url": "",
+        "username": "lumigj02",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-06-03T17:04:52.000Z",
+        "description": "",
+        "id": "1135593201660825601",
+        "is_identity_verified": false,
+        "location": "通往地狱的下水道",
+        "most_recent_tweet_id": "2125912539003224235",
+        "name": "米其林肉人",
+        "pinned_tweet_id": "1938081884598161479",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1935682797181485057/Ya-KnkkO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39,
+          "following_count": 135,
+          "like_count": 2914,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 1181
+        },
+        "url": "",
+        "username": "oii0v0iio",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

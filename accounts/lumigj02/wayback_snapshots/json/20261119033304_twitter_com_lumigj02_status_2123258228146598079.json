@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552918719440924672",
+    "conversation_id": "2123058490830991850",
+    "created_at": "2026-11-19T03:33:04.000Z",
+    "display_text_range": [
+      17,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T04:33:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123258228146598079"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2123040593421172736",
+          "start": 0,
+          "username": "xgmlyl"
+        },
+        {
+          "end": 16,
+          "id": "1457364958841225222",
+          "start": 8,
+          "username": "u7ed2x2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123258228146598079",
+    "in_reply_to_user_id": "2123040593421172736",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123058490830991850",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xgmlyl @u7ed2x2 😭😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552918719440924672",
+        "conversation_id": "2123058490830991850",
+        "created_at": "2026-11-19T03:33:04.000Z",
+        "display_text_range": [
+          17,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T04:33:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123258228146598079"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2123040593421172736",
+              "start": 0,
+              "username": "xgmlyl"
+            },
+            {
+              "end": 16,
+              "id": "1457364958841225222",
+              "start": 8,
+              "username": "u7ed2x2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123258228146598079",
+        "in_reply_to_user_id": "2123040593421172736",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123058490830991850",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xgmlyl @u7ed2x2 😭😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2123040593421172736",
+        "conversation_id": "2123058490830991850",
+        "created_at": "2026-11-18T14:19:23.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T15:19:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123058490830991850"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1457364958841225222",
+              "start": 7,
+              "username": "u7ed2x2"
+            },
+            {
+              "end": 93,
+              "id": "2123040593421172736",
+              "start": 86,
+              "username": "xgmlyl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123058490830991850",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1045,
+          "like_count": 35,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "窝是nelo @u7ed2x2\n今天遇到了难过的事...\n因为设备退登外加2FA丢失，失去了上个账号的访问权限\n\n那就...在这里继续相见吧\n会一直更新的🥲\n窝也是小狗猫 @xgmlyl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "家养猫❤️ @leetfs1\nSolution Architect, ex-SWE\n兼职卖点糖（）\n亲友：\n笨鸟姐姐 @hoshi_Asuka0089\n狗恒 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "leetfs1"
+              },
+              {
+                "end": 75,
+                "start": 59,
+                "username": "hoshi_Asuka0089"
+              },
+              {
+                "end": 90,
+                "start": 79,
+                "username": "xiaoheng22"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MaoJuanQAQ",
+                "end": 23,
+                "expanded_url": "http://t.me/MaoJuanQAQ",
+                "start": 0,
+                "url": "https://t.co/5CRM9NKEu6"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "location": "🍥:联系(尽量tg,推上私信不推送通知)→",
+        "most_recent_tweet_id": "2123258228146598079",
+        "name": "猫卷🏳️‍⚧️｜Lee世界第一可爱！",
+        "pinned_tweet_id": "2113803741560483937",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120794875071533056/urY69Aer_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4675,
+          "following_count": 852,
+          "like_count": 4790,
+          "listed_count": 8,
+          "media_count": 266,
+          "tweet_count": 2195
+        },
+        "url": "https://t.co/5CRM9NKEu6",
+        "username": "lumigj02",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-18T13:09:29.000Z",
+        "description": "玻璃心乖孩子 / mama @A1tk0",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 14,
+                "username": "A1tk0"
+              }
+            ]
+          }
+        },
+        "id": "2123040593421172736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123241868343529567",
+        "name": "小狗猫",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2123040593421172736/1795009321",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123050147252994049/jxyhykFW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 48,
+          "following_count": 52,
+          "like_count": 10,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 7
+        },
+        "url": "",
+        "username": "xgmlyl",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-07T15:11:26.000Z",
+        "description": "脑袋上面没有兽耳 / 💫 @A1tk0",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 13,
+                "username": "A1tk0"
+              }
+            ]
+          }
+        },
+        "id": "1457364958841225222",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2122673660733657347",
+        "name": "𝙉𝙚𝙡𝙤",
+        "pinned_tweet_id": "2048786049632194607",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1457364958841225222/1670680055",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1859466982464290819/5Bmlz1qD_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 1413,
+          "following_count": 989,
+          "like_count": 5202,
+          "listed_count": 2,
+          "media_count": 556,
+          "tweet_count": 2269
+        },
+        "url": "",
+        "username": "u7ed2x2",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

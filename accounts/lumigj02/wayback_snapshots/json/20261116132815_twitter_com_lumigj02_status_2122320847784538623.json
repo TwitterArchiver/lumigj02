@@ -1,0 +1,408 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552918719440924672",
+    "conversation_id": "2122131528637624456",
+    "created_at": "2026-11-16T13:28:15.000Z",
+    "display_text_range": [
+      30,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T14:28:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122320847784538623"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2112056419679891456",
+          "start": 0,
+          "username": "gunmu0721"
+        },
+        {
+          "end": 20,
+          "id": "1254442404410621958",
+          "start": 11,
+          "username": "zwh20081"
+        },
+        {
+          "end": 29,
+          "id": "1167792264795394048",
+          "start": 21,
+          "username": "leetfs1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122320847784538623",
+    "in_reply_to_user_id": "2112056419679891456",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122319983762182386",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gunmu0721 @zwh20081 @leetfs1 不好用，那些什么各种AI专家和技能库花里胡哨的但是没啥用，效果不好"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552918719440924672",
+        "conversation_id": "2122131528637624456",
+        "created_at": "2026-11-16T13:28:15.000Z",
+        "display_text_range": [
+          30,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T14:28:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122320847784538623"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2112056419679891456",
+              "start": 0,
+              "username": "gunmu0721"
+            },
+            {
+              "end": 20,
+              "id": "1254442404410621958",
+              "start": 11,
+              "username": "zwh20081"
+            },
+            {
+              "end": 29,
+              "id": "1167792264795394048",
+              "start": 21,
+              "username": "leetfs1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122320847784538623",
+        "in_reply_to_user_id": "2112056419679891456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122319983762182386",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gunmu0721 @zwh20081 @leetfs1 不好用，那些什么各种AI专家和技能库花里胡哨的但是没啥用，效果不好"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2112056419679891456",
+        "conversation_id": "2122131528637624456",
+        "created_at": "2026-11-16T13:24:49.000Z",
+        "display_text_range": [
+          29,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T14:24:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122319983762182386"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1552918719440924672",
+              "start": 0,
+              "username": "lumigj02"
+            },
+            {
+              "end": 19,
+              "id": "1254442404410621958",
+              "start": 10,
+              "username": "zwh20081"
+            },
+            {
+              "end": 28,
+              "id": "1167792264795394048",
+              "start": 20,
+              "username": "leetfs1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122319983762182386",
+        "in_reply_to_user_id": "1552918719440924672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122310326561738973",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lumigj02 @zwh20081 @leetfs1 那到底是好用还是不好用 🤔"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "家养猫 @leetfs1\n姐姐 @hoshi_Asuka0089 狗恒 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 4,
+                "username": "leetfs1"
+              },
+              {
+                "end": 32,
+                "start": 16,
+                "username": "hoshi_Asuka0089"
+              },
+              {
+                "end": 47,
+                "start": 36,
+                "username": "xiaoheng22"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MaoJuanQAQ",
+                "end": 23,
+                "expanded_url": "http://t.me/MaoJuanQAQ",
+                "start": 0,
+                "url": "https://t.co/5CRM9NKEu6"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "location": "🍥:联系(尽量tg,推上私信不推送通知)→",
+        "most_recent_tweet_id": "2122320847784538623",
+        "name": "猫卷🏳️‍⚧️｜Lee世界第一可爱！",
+        "pinned_tweet_id": "2113803741560483937",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120794875071533056/urY69Aer_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4672,
+          "following_count": 850,
+          "like_count": 4764,
+          "listed_count": 8,
+          "media_count": 268,
+          "tweet_count": 2172
+        },
+        "url": "https://t.co/5CRM9NKEu6",
+        "username": "lumigj02",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-19T05:41:56.000Z",
+        "description": "",
+        "id": "2112056419679891456",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122320095829733829",
+        "name": "滚木",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112056914507124736/Lx_LTASQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 40,
+          "like_count": 62,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 166
+        },
+        "url": "",
+        "username": "gunmu0721",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-26T16:09:22.000Z",
+        "description": "服务器运维&深度学习业余人士 ＆打工人\n新企划筹备中\nzwh20081@solart.pro 商务\n💖 @Littleloong233\nnya @OukaroMF\n逃生舱：@zwh18002",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 52,
+                "username": "Littleloong233"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "OukaroMF"
+              },
+              {
+                "end": 95,
+                "start": 86,
+                "username": "zwh18002"
+              }
+            ]
+          }
+        },
+        "id": "1254442404410621958",
+        "is_identity_verified": true,
+        "location": "成都",
+        "most_recent_tweet_id": "2122313424227233981",
+        "name": "zwh20081🍥",
+        "pinned_tweet_id": "2064339175001018652",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1254442404410621958/1773820644",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064624898262323200/ed1cWS8r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1612,
+          "following_count": 450,
+          "like_count": 24355,
+          "listed_count": 5,
+          "media_count": 868,
+          "tweet_count": 14656
+        },
+        "url": "",
+        "username": "zwh20081",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-31T13:32:39.000Z",
+        "description": "老婆 @lumigj02 | Member of @MtFwiki & @RLEwiki & @AB_aboutTrans | Intern at https://t.co/dkwoFb9hyL | Love RISC-V | Trans ally 🏳️‍⚧️ | They/Them",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 3,
+                "username": "lumigj02"
+              },
+              {
+                "end": 33,
+                "start": 25,
+                "username": "MtFwiki"
+              },
+              {
+                "end": 44,
+                "start": 36,
+                "username": "RLEwiki"
+              },
+              {
+                "end": 61,
+                "start": 47,
+                "username": "AB_aboutTrans"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "is.cas.cn",
+                "end": 97,
+                "expanded_url": "http://is.cas.cn",
+                "start": 74,
+                "url": "https://t.co/dkwoFb9hyL"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "leetfs.com",
+                "end": 23,
+                "expanded_url": "https://leetfs.com/",
+                "start": 0,
+                "url": "https://t.co/US8IASVs7i"
+              }
+            ]
+          }
+        },
+        "id": "1167792264795394048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122131528637624456",
+        "name": "Lee🏳️‍⚧️｜猫卷世界第一可爱！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1167792264795394048/1755374726",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120815015511179265/za84uRhy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4808,
+          "following_count": 2226,
+          "like_count": 2997,
+          "listed_count": 22,
+          "media_count": 1046,
+          "tweet_count": 6431
+        },
+        "url": "https://t.co/US8IASVs7i",
+        "username": "leetfs1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

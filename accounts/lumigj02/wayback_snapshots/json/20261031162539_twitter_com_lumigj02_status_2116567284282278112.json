@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552918719440924672",
+    "conversation_id": "2116006154962964957",
+    "created_at": "2026-10-31T16:25:39.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T17:25:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116567284282278112"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1324778451946020865",
+          "start": 0,
+          "username": "beastere_susu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116567284282278112",
+    "in_reply_to_user_id": "1324778451946020865",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116006154962964957",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@beastere_susu 好耶！～"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2116006154962964957].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2116006154962964957",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2116006154962964957"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552918719440924672",
+        "conversation_id": "2116006154962964957",
+        "created_at": "2026-10-31T16:25:39.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T17:25:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116567284282278112"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1324778451946020865",
+              "start": 0,
+              "username": "beastere_susu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116567284282278112",
+        "in_reply_to_user_id": "1324778451946020865",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116006154962964957",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@beastere_susu 好耶！～"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "老婆 @leetfs1\n姐姐 @hoshi_Asuka0089 狗恒 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 3,
+                "username": "leetfs1"
+              },
+              {
+                "end": 31,
+                "start": 15,
+                "username": "hoshi_Asuka0089"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "xiaoheng22"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MaoJuanQAQ",
+                "end": 23,
+                "expanded_url": "http://t.me/MaoJuanQAQ",
+                "start": 0,
+                "url": "https://t.co/5CRM9NKEu6"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "location": "🍥：私信/联系→",
+        "most_recent_tweet_id": "2116567284282278112",
+        "name": "猫卷｜Lee世界第一可爱！",
+        "pinned_tweet_id": "2113803741560483937",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111764407814696961/N-w_8TiF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4608,
+          "following_count": 840,
+          "like_count": 4707,
+          "listed_count": 8,
+          "media_count": 248,
+          "tweet_count": 1995
+        },
+        "url": "https://t.co/5CRM9NKEu6",
+        "username": "lumigj02",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-06T18:19:39.000Z",
+        "description": "一个下流又恶心的白痴🥴\n出厂日期2005.8.10／💛🤍💜🖤&泛性恋/enby（？）hrt进行中/💔我有唐氏综合征💔/brony🐴/不建政🤗／妈咪🥰：@wwl15956a/好宝宝🥰：@Antivinac_brony",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 85,
+                "start": 75,
+                "username": "wwl15956a"
+              },
+              {
+                "end": 107,
+                "start": 91,
+                "username": "Antivinac_brony"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/beastere_xy",
+                "end": 23,
+                "expanded_url": "http://t.me/beastere_xy",
+                "start": 0,
+                "url": "https://t.co/eJDnjwYJ8V"
+              }
+            ]
+          }
+        },
+        "id": "1324778451946020865",
+        "is_identity_verified": false,
+        "location": "山的东边",
+        "most_recent_tweet_id": "2101189957230727405",
+        "name": "✨star小悦੭ ᐕ)੭",
+        "pinned_tweet_id": "2074900965837431204",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1324778451946020865/1772546843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067096663890767872/Bz-WMM9S_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 1073,
+          "following_count": 380,
+          "like_count": 21173,
+          "listed_count": 4,
+          "media_count": 1083,
+          "tweet_count": 8118
+        },
+        "url": "https://t.co/eJDnjwYJ8V",
+        "username": "beastere_susu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

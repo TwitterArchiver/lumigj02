@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108511589037215744"
+      ]
+    },
+    "author_id": "1552918719440924672",
+    "conversation_id": "2108511598239457726",
+    "created_at": "2026-10-09T10:55:13.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T11:55:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108511598239457726"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/FKGtmX3Str",
+          "end": 38,
+          "expanded_url": "https://x.com/lumigj02/status/2108511598239457726/photo/1",
+          "media_key": "3_2108511589037215744",
+          "start": 15,
+          "url": "https://t.co/FKGtmX3Str"
+        },
+        {
+          "display_url": "x.com/just_lov3_l/st…",
+          "end": 62,
+          "expanded_url": "https://twitter.com/just_lov3_l/status/2108490770198196284",
+          "start": 39,
+          "url": "https://t.co/KNrYVQNZwt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108511598239457726",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108511589037215744"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108490770198196284",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "去年超速驾照被吊销了（\n咳咳 https://t.co/FKGtmX3Str https://t.co/KNrYVQNZwt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 281,
+        "media_key": "3_2108511589037215744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HULwHm1bkAAy9EP.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108511589037215744"
+          ]
+        },
+        "author_id": "1552918719440924672",
+        "conversation_id": "2108511598239457726",
+        "created_at": "2026-10-09T10:55:13.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T11:55:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108511598239457726"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FKGtmX3Str",
+              "end": 38,
+              "expanded_url": "https://x.com/lumigj02/status/2108511598239457726/photo/1",
+              "media_key": "3_2108511589037215744",
+              "start": 15,
+              "url": "https://t.co/FKGtmX3Str"
+            },
+            {
+              "display_url": "x.com/just_lov3_l/st…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/just_lov3_l/status/2108490770198196284",
+              "start": 39,
+              "url": "https://t.co/KNrYVQNZwt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108511598239457726",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108511589037215744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108490770198196284",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "去年超速驾照被吊销了（\n咳咳 https://t.co/FKGtmX3Str https://t.co/KNrYVQNZwt"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1293606723719057408",
+        "conversation_id": "2108481167729275035",
+        "created_at": "2026-10-09T09:32:28.000Z",
+        "display_text_range": [
+          10,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T10:32:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108490770198196284"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1552918719440924672",
+              "start": 0,
+              "username": "lumigj02"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108490770198196284",
+        "in_reply_to_user_id": "1552918719440924672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 34,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108481167729275035",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "@lumigj02 你們高速公路可以跑那麼快的嗎😦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "在成都玩法系车的xyn（\n家养猫 @leetfs1\n姐姐 @hoshi_asuka0089 | 坏恒 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 17,
+                "username": "leetfs1"
+              },
+              {
+                "end": 45,
+                "start": 29,
+                "username": "hoshi_asuka0089"
+              },
+              {
+                "end": 62,
+                "start": 51,
+                "username": "xiaoheng22"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MaoJuanQAQ",
+                "end": 23,
+                "expanded_url": "http://t.me/MaoJuanQAQ",
+                "start": 0,
+                "url": "https://t.co/5CRM9NK6Ey"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "location": "🍥：私信/联系→",
+        "most_recent_tweet_id": "2108511598239457726",
+        "name": "猫卷🐱✨",
+        "pinned_tweet_id": "2106565824018554885",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106406897360457728/zPE46bmy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4532,
+          "following_count": 844,
+          "like_count": 4596,
+          "listed_count": 9,
+          "media_count": 229,
+          "tweet_count": 1817
+        },
+        "url": "https://t.co/5CRM9NK6Ey",
+        "username": "lumigj02",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-12T17:54:27.000Z",
+        "description": "因為人生太無趣了,所以經常藏在有趣人的身後(՞⸝⸝o̴̶̷̥᷅ ̫ o̴̶̷᷄⸝⸝՞)",
+        "id": "1293606723719057408",
+        "is_identity_verified": false,
+        "location": "陽光底下",
+        "most_recent_tweet_id": "2108490770198196284",
+        "name": "影子____",
+        "pinned_tweet_id": "1897248451760648365",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1293606723719057408/1737394223",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095083440140091393/D_tbo_1W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 266,
+          "like_count": 6018,
+          "listed_count": 1,
+          "media_count": 158,
+          "tweet_count": 948
+        },
+        "url": "",
+        "username": "JusT_Lov3_L",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552918719440924672",
+    "conversation_id": "2119023500388418000",
+    "created_at": "2026-11-07T23:11:17.000Z",
+    "display_text_range": [
+      29,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T00:11:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119206082279305354"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1319578357395156993",
+          "start": 0,
+          "username": "yoshino_2333"
+        },
+        {
+          "end": 28,
+          "id": "1679740234970300419",
+          "start": 14,
+          "username": "zip_explosion"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119206082279305354",
+    "in_reply_to_user_id": "1319578357395156993",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119023500388418000",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yoshino_2333 @zip_explosion 你们xql天天喂来喂去的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4000,
+        "media_key": "3_2119023471791591424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWhIntraUAApYFP.jpg",
+        "width": 3000
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2119023487889428480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWhIoppb0AAObe1.jpg",
+        "width": 3000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552918719440924672",
+        "conversation_id": "2119023500388418000",
+        "created_at": "2026-11-07T23:11:17.000Z",
+        "display_text_range": [
+          29,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T00:11:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119206082279305354"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1319578357395156993",
+              "start": 0,
+              "username": "yoshino_2333"
+            },
+            {
+              "end": 28,
+              "id": "1679740234970300419",
+              "start": 14,
+              "username": "zip_explosion"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119206082279305354",
+        "in_reply_to_user_id": "1319578357395156993",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119023500388418000",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yoshino_2333 @zip_explosion 你们xql天天喂来喂去的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119023471791591424",
+            "3_2119023487889428480"
+          ]
+        },
+        "author_id": "1319578357395156993",
+        "conversation_id": "2119023500388418000",
+        "created_at": "2026-11-07T11:05:46.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T12:05:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119023500388418000"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1679740234970300419",
+              "start": 3,
+              "username": "zip_explosion"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LsIK8SFTBb",
+              "end": 47,
+              "expanded_url": "https://x.com/yoshino_2333/status/2119023500388418000/photo/1",
+              "media_key": "3_2119023471791591424",
+              "start": 24,
+              "url": "https://t.co/LsIK8SFTBb"
+            },
+            {
+              "display_url": "pic.x.com/LsIK8SFTBb",
+              "end": 47,
+              "expanded_url": "https://x.com/yoshino_2333/status/2119023500388418000/photo/1",
+              "media_key": "3_2119023487889428480",
+              "start": 24,
+              "url": "https://t.co/LsIK8SFTBb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119023500388418000",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2119023471791591424"
+          },
+          {
+            "media_key": "3_2119023487889428480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 457,
+          "like_count": 23,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "感谢 @zip_explosion 的投喂喵！ https://t.co/LsIK8SFTBb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "家养老婆猫 @leetfs1\n姐姐 @hoshi_Asuka0089 狗恒 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "leetfs1"
+              },
+              {
+                "end": 34,
+                "start": 18,
+                "username": "hoshi_Asuka0089"
+              },
+              {
+                "end": 49,
+                "start": 38,
+                "username": "xiaoheng22"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MaoJuanQAQ",
+                "end": 23,
+                "expanded_url": "http://t.me/MaoJuanQAQ",
+                "start": 0,
+                "url": "https://t.co/5CRM9NKEu6"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "location": "🍥:联系(尽量tg,推上私信不推送通知)→",
+        "most_recent_tweet_id": "2119206082279305354",
+        "name": "猫卷🏳️‍⚧️｜Lee世界第一可爱！",
+        "pinned_tweet_id": "2113803741560483937",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111764407814696961/N-w_8TiF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4637,
+          "following_count": 846,
+          "like_count": 4735,
+          "listed_count": 8,
+          "media_count": 259,
+          "tweet_count": 2058
+        },
+        "url": "https://t.co/5CRM9NKEu6",
+        "username": "lumigj02",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-10-23T09:56:17.000Z",
+        "description": "大一 | 希望成为一个有趣、独特的人 | Frontend/ReactNative Developer | AI 拉屎督察官 | Tweets in EN/CN\n\n「I love the world and everything in it.」",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/roitium",
+                "end": 23,
+                "expanded_url": "https://github.com/roitium",
+                "start": 0,
+                "url": "https://t.co/z8BZ98SA9U"
+              }
+            ]
+          }
+        },
+        "id": "1319578357395156993",
+        "is_identity_verified": false,
+        "location": "你的电脑",
+        "most_recent_tweet_id": "2119079317741400460",
+        "name": "Yoshino233",
+        "pinned_tweet_id": "2086658175890260182",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1319578357395156993/1791216871",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115641085980766208/hwQy8QIg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2896,
+          "following_count": 738,
+          "like_count": 30553,
+          "listed_count": 4,
+          "media_count": 1233,
+          "tweet_count": 17745
+        },
+        "url": "https://t.co/z8BZ98SA9U",
+        "username": "yoshino_2333",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-14T06:31:06.000Z",
+        "description": "笑容都去哪里了呢……\n\n忧郁中，少话",
+        "id": "1679740234970300419",
+        "is_identity_verified": false,
+        "location": "Tokyo",
+        "most_recent_tweet_id": "2119079050790699419",
+        "name": "傲娇小有咲✘",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1679740234970300419/1777056523",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078915148836962304/gs5IhHob_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 113,
+          "like_count": 161,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 107
+        },
+        "url": "",
+        "username": "zip_explosion",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

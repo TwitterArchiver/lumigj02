@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128120949988110336"
+      ]
+    },
+    "author_id": "1552918719440924672",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2128120955763560953",
+    "created_at": "2026-12-02T13:35:49.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T14:35:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128120955763560953"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/c3lof35YjF",
+          "end": 97,
+          "expanded_url": "https://x.com/lumigj02/status/2128120955763560953/photo/1",
+          "media_key": "3_2128120949988110336",
+          "start": 74,
+          "url": "https://t.co/c3lof35YjF"
+        },
+        {
+          "display_url": "x.com/cherylnatsu/st…",
+          "end": 121,
+          "expanded_url": "https://twitter.com/cherylnatsu/status/2128059830346940436",
+          "start": 98,
+          "url": "https://t.co/ZlvjQeKBdL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128120955763560953",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128120949988110336"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128059830346940436",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "之前猫还自己花钱买过一年，然后到处叼着付款记录跟别的猫猫炫耀\n现在？\n现在intellij对我来说最大的功能就是ctrl + shift + F了 https://t.co/c3lof35YjF https://t.co/ZlvjQeKBdL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 403,
+        "media_key": "3_2128120949988110336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiauo8bsAA4g3y.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128120949988110336"
+          ]
+        },
+        "author_id": "1552918719440924672",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2128120955763560953",
+        "created_at": "2026-12-02T13:35:49.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T14:35:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128120955763560953"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/c3lof35YjF",
+              "end": 97,
+              "expanded_url": "https://x.com/lumigj02/status/2128120955763560953/photo/1",
+              "media_key": "3_2128120949988110336",
+              "start": 74,
+              "url": "https://t.co/c3lof35YjF"
+            },
+            {
+              "display_url": "x.com/cherylnatsu/st…",
+              "end": 121,
+              "expanded_url": "https://twitter.com/cherylnatsu/status/2128059830346940436",
+              "start": 98,
+              "url": "https://t.co/ZlvjQeKBdL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128120955763560953",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128120949988110336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128059830346940436",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "之前猫还自己花钱买过一年，然后到处叼着付款记录跟别的猫猫炫耀\n现在？\n现在intellij对我来说最大的功能就是ctrl + shift + F了 https://t.co/c3lof35YjF https://t.co/ZlvjQeKBdL"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "188330055",
+        "conversation_id": "2128059830346940436",
+        "created_at": "2026-12-02T09:32:55.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T10:32:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128059830346940436"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128059830346940436",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1576,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "当年的JB有多风光？用IDEA（注册机盗版）的人看我用Eclipse，就像现在用上Claude Code的人看我用豆包一样，眼神里有傲慢、有同情、有不屑。\n\n现在JB居然也要裁员了？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "🥺❤️ @leetfs1\n- - -\n@hoshi_asuka0089 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 4,
+                "username": "leetfs1"
+              },
+              {
+                "end": 35,
+                "start": 19,
+                "username": "hoshi_asuka0089"
+              },
+              {
+                "end": 47,
+                "start": 36,
+                "username": "xiaoheng22"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128120955763560953",
+        "name": "Lumi🏳️‍⚧️｜Lee家的傻子猫卷！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120794875071533056/urY69Aer_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4712,
+          "following_count": 843,
+          "like_count": 4868,
+          "listed_count": 8,
+          "media_count": 15,
+          "tweet_count": 94
+        },
+        "url": "",
+        "username": "lumigj02",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-09-08T13:43:45.000Z",
+        "description": "苹果产品相关话题优秀X友（前身为推友）",
+        "id": "188330055",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128086144109986035",
+        "name": "夏雨婷",
+        "pinned_tweet_id": "1853041525141217601",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/188330055/1778768559",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1909990228821250049/60ODW_Qj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19355,
+          "following_count": 4523,
+          "like_count": 12305,
+          "listed_count": 150,
+          "media_count": 991,
+          "tweet_count": 61956
+        },
+        "url": "",
+        "username": "cherylnatsu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

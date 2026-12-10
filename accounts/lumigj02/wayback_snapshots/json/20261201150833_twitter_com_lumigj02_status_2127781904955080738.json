@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552918719440924672",
+    "conversation_id": "2127734984912101840",
+    "created_at": "2026-12-01T15:08:33.000Z",
+    "display_text_range": [
+      33,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T16:08:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127781904955080738"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1431393567919034376",
+          "start": 0,
+          "username": "TdLQV7pNQoH6fkR"
+        },
+        {
+          "end": 32,
+          "id": "165042900",
+          "start": 17,
+          "username": "captain_berkut"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127781904955080738",
+    "in_reply_to_user_id": "1431393567919034376",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127743112248455572",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TdLQV7pNQoH6fkR @captain_berkut 🌿"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1008,
+        "media_key": "3_2127743042480394241",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYdDBhxaUAE8ND9.jpg",
+        "width": 1792
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552918719440924672",
+        "conversation_id": "2127734984912101840",
+        "created_at": "2026-12-01T15:08:33.000Z",
+        "display_text_range": [
+          33,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T16:08:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127781904955080738"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1431393567919034376",
+              "start": 0,
+              "username": "TdLQV7pNQoH6fkR"
+            },
+            {
+              "end": 32,
+              "id": "165042900",
+              "start": 17,
+              "username": "captain_berkut"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127781904955080738",
+        "in_reply_to_user_id": "1431393567919034376",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127743112248455572",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TdLQV7pNQoH6fkR @captain_berkut 🌿"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127743042480394241"
+          ]
+        },
+        "author_id": "1431393567919034376",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127734984912101840",
+        "created_at": "2026-12-01T12:34:24.000Z",
+        "display_text_range": [
+          16,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T13:34:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127743112248455572"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "165042900",
+              "start": 0,
+              "username": "captain_berkut"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rMpgNAFICL",
+              "end": 51,
+              "expanded_url": "https://x.com/TdLQV7pNQoH6fkR/status/2127743112248455572/photo/1",
+              "media_key": "3_2127743042480394241",
+              "start": 28,
+              "url": "https://t.co/rMpgNAFICL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127743112248455572",
+        "in_reply_to_user_id": "165042900",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127743042480394241"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 30,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127734984912101840",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@captain_berkut 这两位的姿势真眼熟啊（ https://t.co/rMpgNAFICL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "🥺❤️ @leetfs1\n- - -\n@hoshi_asuka0089 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 4,
+                "username": "leetfs1"
+              },
+              {
+                "end": 35,
+                "start": 19,
+                "username": "hoshi_asuka0089"
+              },
+              {
+                "end": 47,
+                "start": 36,
+                "username": "xiaoheng22"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127781904955080738",
+        "name": "Lumi🏳️‍⚧️｜Lee家的傻子猫卷！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120794875071533056/urY69Aer_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4717,
+          "following_count": 843,
+          "like_count": 4869,
+          "listed_count": 8,
+          "media_count": 14,
+          "tweet_count": 92
+        },
+        "url": "",
+        "username": "lumigj02",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-27T23:09:57.000Z",
+        "description": "法系稀有逼车车主\n经验丰富牧猫人\n备用号 @AmyWill33817958。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 21,
+                "username": "AmyWill33817958"
+              }
+            ]
+          }
+        },
+        "id": "1431393567919034376",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127746097510809958",
+        "name": "妮露的206CC中期延寿改进型",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1431393567919034376/1787324845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2017679366696931331/kQm7FRsr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1155,
+          "following_count": 530,
+          "like_count": 19081,
+          "listed_count": 11,
+          "media_count": 2987,
+          "tweet_count": 12711
+        },
+        "url": "",
+        "username": "TdLQV7pNQoH6fkR",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-07-10T12:39:11.000Z",
+        "description": "ベルクトと申します。グータラな会社員で痛車乗りで痛車イベントついでに独断と偏見で各地の美味しい物や珍しい物を食べ歩き呑み歩いております。愛車はプジョーRCZR FinalVerで仕様はブルーアーカイブ 天童アリスです。",
+        "id": "165042900",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127743281438323035",
+        "name": "ベルクト",
+        "pinned_tweet_id": "1980922079017923019",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/165042900/1762167310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1981647299584368640/0xsLS9jv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1814,
+          "following_count": 1230,
+          "like_count": 118082,
+          "listed_count": 10,
+          "media_count": 10562,
+          "tweet_count": 35598
+        },
+        "url": "",
+        "username": "captain_berkut",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

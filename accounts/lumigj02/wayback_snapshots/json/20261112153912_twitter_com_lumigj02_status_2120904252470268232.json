@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552918719440924672",
+    "conversation_id": "2120816825386852834",
+    "created_at": "2026-11-12T15:39:12.000Z",
+    "display_text_range": [
+      15,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T16:39:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120904252470268232"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1923277252646797316",
+          "start": 0,
+          "username": "guilingzhouyi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120904252470268232",
+    "in_reply_to_user_id": "1923277252646797316",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120847711654260833",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@guilingzhouyi 厉害的人总能吃到饭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552918719440924672",
+        "conversation_id": "2120816825386852834",
+        "created_at": "2026-11-12T15:39:12.000Z",
+        "display_text_range": [
+          15,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T16:39:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120904252470268232"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1923277252646797316",
+              "start": 0,
+              "username": "guilingzhouyi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120904252470268232",
+        "in_reply_to_user_id": "1923277252646797316",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120847711654260833",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@guilingzhouyi 厉害的人总能吃到饭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1923277252646797316",
+        "conversation_id": "2120816825386852834",
+        "created_at": "2026-11-12T11:54:32.000Z",
+        "display_text_range": [
+          10,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T12:54:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120847711654260833"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1552918719440924672",
+              "start": 0,
+              "username": "lumigj02"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120847711654260833",
+        "in_reply_to_user_id": "1552918719440924672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 72,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120816825386852834",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@lumigj02 软工还有救嘛😭😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "Solution Architect\n兼职法系专修，照顾两台雪铁龙（\n家养老婆猫 @leetfs1\n姐姐 @hoshi_Asuka0089 狗恒 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 41,
+                "username": "leetfs1"
+              },
+              {
+                "end": 69,
+                "start": 53,
+                "username": "hoshi_Asuka0089"
+              },
+              {
+                "end": 84,
+                "start": 73,
+                "username": "xiaoheng22"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MaoJuanQAQ",
+                "end": 23,
+                "expanded_url": "http://t.me/MaoJuanQAQ",
+                "start": 0,
+                "url": "https://t.co/5CRM9NKEu6"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "location": "🍥:联系(尽量tg,推上私信不推送通知)→",
+        "most_recent_tweet_id": "2120904252470268232",
+        "name": "猫卷🏳️‍⚧️｜Lee世界第一可爱！",
+        "pinned_tweet_id": "2113803741560483937",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120794875071533056/urY69Aer_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4644,
+          "following_count": 848,
+          "like_count": 4759,
+          "listed_count": 8,
+          "media_count": 261,
+          "tweet_count": 2099
+        },
+        "url": "https://t.co/5CRM9NKEu6",
+        "username": "lumigj02",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-16T07:20:45.000Z",
+        "description": "06 ‖ 计算机 ‖ 大二 ‖ 社恐型INTJ \n全天候在线…😋 （不回就是等寻找稳定隐私环境才能上X😫，还分手机😋）\n日常 / 二次元（不混不推…） / Vibe coding…\n不擅表达🙃想一句话要好久（这是人思考吗？😨），不过能提供情绪价值（大概？😋），简介就先这样写喵~，后面再说捏…\n: )",
+        "id": "1923277252646797316",
+        "is_identity_verified": false,
+        "location": "想在哪就在哪~",
+        "most_recent_tweet_id": "2120903992515674262",
+        "name": "真一喵~",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1923277252646797316/1793975888",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118714554503081984/W6c0GLGs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 150,
+          "like_count": 994,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 758
+        },
+        "url": "",
+        "username": "guilingzhouyi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
