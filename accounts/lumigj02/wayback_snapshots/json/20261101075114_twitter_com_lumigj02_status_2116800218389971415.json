@@ -1,0 +1,211 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1552918719440924672",
+    "conversation_id": "2116683833496211888",
+    "created_at": "2026-11-01T07:51:14.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T08:51:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116800218389971415"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1125017516055482368",
+          "start": 0,
+          "username": "String_fish"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116800218389971415",
+    "in_reply_to_user_id": "1125017516055482368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116787288395165909",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@String_fish 羡慕谁"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2116787288395165909].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2116787288395165909",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2116787288395165909"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552918719440924672",
+        "conversation_id": "2116683833496211888",
+        "created_at": "2026-11-01T07:51:14.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T08:51:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116800218389971415"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1125017516055482368",
+              "start": 0,
+              "username": "String_fish"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116800218389971415",
+        "in_reply_to_user_id": "1125017516055482368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116787288395165909",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@String_fish 羡慕谁"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "老婆 @leetfs1\n姐姐 @hoshi_Asuka0089 狗恒 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 3,
+                "username": "leetfs1"
+              },
+              {
+                "end": 31,
+                "start": 15,
+                "username": "hoshi_Asuka0089"
+              },
+              {
+                "end": 46,
+                "start": 35,
+                "username": "xiaoheng22"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MaoJuanQAQ",
+                "end": 23,
+                "expanded_url": "http://t.me/MaoJuanQAQ",
+                "start": 0,
+                "url": "https://t.co/5CRM9NK6Ey"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "location": "🍥：私信/联系→",
+        "most_recent_tweet_id": "2116800218389971415",
+        "name": "猫卷｜Lee世界第一可爱！",
+        "pinned_tweet_id": "2113803741560483937",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111764407814696961/N-w_8TiF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4609,
+          "following_count": 842,
+          "like_count": 4715,
+          "listed_count": 8,
+          "media_count": 252,
+          "tweet_count": 2008
+        },
+        "url": "https://t.co/5CRM9NK6Ey",
+        "username": "lumigj02",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-05-05T12:40:52.000Z",
+        "description": "Salted fish\n一条咸鱼。",
+        "id": "1125017516055482368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107168715028812116",
+        "name": "Arius sul G String",
+        "pinned_tweet_id": "1906695939617878398",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1125017516055482368/1740669968",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1726651138899144704/1YP2C4fU_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 696,
+          "following_count": 2013,
+          "like_count": 116266,
+          "listed_count": 4,
+          "media_count": 164,
+          "tweet_count": 3116
+        },
+        "url": "",
+        "username": "String_fish",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,498 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124104247977676800"
+      ]
+    },
+    "author_id": "1552918719440924672",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A movie genre like Action",
+          "id": "87",
+          "name": "Movie Genre"
+        },
+        "entity": {
+          "id": "1290284517027012611",
+          "name": "Historical films"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Movies",
+          "id": "1072936713134071808",
+          "name": "Movies"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1276514328007467008",
+          "name": "Movies & TV"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1290284517027012611",
+          "name": "Historical films"
+        }
+      }
+    ],
+    "conversation_id": "2124104263794413907",
+    "created_at": "2026-11-21T11:34:55.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T12:34:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124104263794413907"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/hvumF3xzwA",
+          "end": 55,
+          "expanded_url": "https://x.com/lumigj02/status/2124104263794413907/photo/1",
+          "media_key": "3_2124104247977676800",
+          "start": 32,
+          "url": "https://t.co/hvumF3xzwA"
+        },
+        {
+          "display_url": "x.com/castiliay/stat…",
+          "end": 79,
+          "expanded_url": "https://twitter.com/castiliay/status/2124092162942149098",
+          "start": 56,
+          "url": "https://t.co/05dpbJbpDF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124104263794413907",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124104247977676800"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124092162942149098",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "我跟我哥关系也很好（挠头\n当然可能因为从以前到现在玩的就都很好 https://t.co/hvumF3xzwA https://t.co/05dpbJbpDF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124104247977676800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpVjz6bkAAVSiG.jpg",
+        "width": 944
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124104247977676800"
+          ]
+        },
+        "author_id": "1552918719440924672",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A movie genre like Action",
+              "id": "87",
+              "name": "Movie Genre"
+            },
+            "entity": {
+              "id": "1290284517027012611",
+              "name": "Historical films"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Movies",
+              "id": "1072936713134071808",
+              "name": "Movies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1276514328007467008",
+              "name": "Movies & TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1290284517027012611",
+              "name": "Historical films"
+            }
+          }
+        ],
+        "conversation_id": "2124104263794413907",
+        "created_at": "2026-11-21T11:34:55.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:34:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124104263794413907"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hvumF3xzwA",
+              "end": 55,
+              "expanded_url": "https://x.com/lumigj02/status/2124104263794413907/photo/1",
+              "media_key": "3_2124104247977676800",
+              "start": 32,
+              "url": "https://t.co/hvumF3xzwA"
+            },
+            {
+              "display_url": "x.com/castiliay/stat…",
+              "end": 79,
+              "expanded_url": "https://twitter.com/castiliay/status/2124092162942149098",
+              "start": 56,
+              "url": "https://t.co/05dpbJbpDF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124104263794413907",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124104247977676800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124092162942149098",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "我跟我哥关系也很好（挠头\n当然可能因为从以前到现在玩的就都很好 https://t.co/hvumF3xzwA https://t.co/05dpbJbpDF"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1026110220836036609",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A movie genre like Action",
+              "id": "87",
+              "name": "Movie Genre"
+            },
+            "entity": {
+              "id": "1290284517027012611",
+              "name": "Historical films"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Movies",
+              "id": "1072936713134071808",
+              "name": "Movies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1276514328007467008",
+              "name": "Movies & TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1290284517027012611",
+              "name": "Historical films"
+            }
+          }
+        ],
+        "conversation_id": "2124092162942149098",
+        "created_at": "2026-11-21T10:46:50.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T11:46:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124092162942149098"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/haozhuang17724…",
+              "end": 130,
+              "expanded_url": "https://twitter.com/haozhuang17724/status/2123564478600286544",
+              "start": 107,
+              "url": "https://t.co/5d62jIv5sT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124092162942149098",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 134,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123564478600286544",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "没坑过我哥，就是上溯历史 接近十年前 在我哥失恋的时候陪他吃饭看电影压马路然后按过去的习惯太晚了懒得回家直接住他家了\n然后他小头比大头诚实，就没有然后了\n\n后来我在其他人那也听过一个很像的故事，跨女骨科好磕爱磕） https://t.co/5d62jIv5sT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "傻子猫⬆️\n聪明猫➡️@leetfs1\n- - - \n姐姐@hoshi_asuka0089 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 11,
+                "username": "leetfs1"
+              },
+              {
+                "end": 45,
+                "start": 29,
+                "username": "hoshi_asuka0089"
+              },
+              {
+                "end": 57,
+                "start": 46,
+                "username": "xiaoheng22"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124104263794413907",
+        "name": "猫卷🏳️‍⚧️｜Lee世界第一可爱！",
+        "pinned_tweet_id": "2113803741560483937",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120794875071533056/urY69Aer_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4680,
+          "following_count": 848,
+          "like_count": 4801,
+          "listed_count": 8,
+          "media_count": 272,
+          "tweet_count": 2214
+        },
+        "url": "",
+        "username": "lumigj02",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-08-05T14:18:35.000Z",
+        "description": "transgirl or enby/based成都or广州/p图苦手 真人跟图差不多/纯爱魅魔or纯情的黄色少女/二手数码小商贩 提供各种定制化服务/百无禁忌 想聊点啥都可以\n前Goalkeeper 主队皇马/阿森纳/国米\n前小律师（被性骚扰劝退)，历史重度爱好者 不发癫\n什么🚪不🚪的 我不造啊 我朋友圈全都是发疯",
+        "id": "1026110220836036609",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2124097751269187762",
+        "name": "Castilia y",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1786810501911236609/iB997FgO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2416,
+          "following_count": 352,
+          "like_count": 1536,
+          "listed_count": 7,
+          "media_count": 111,
+          "tweet_count": 602
+        },
+        "url": "",
+        "username": "CastiliaY",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

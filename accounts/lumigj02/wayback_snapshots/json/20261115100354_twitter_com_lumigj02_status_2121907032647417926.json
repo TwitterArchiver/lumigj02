@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121906972505387008"
+      ]
+    },
+    "author_id": "1552918719440924672",
+    "conversation_id": "2121907032647417926",
+    "created_at": "2026-11-15T10:03:54.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T11:03:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121907032647417926"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/xoeBAVEts5",
+          "end": 29,
+          "expanded_url": "https://x.com/lumigj02/status/2121907032647417926/video/1",
+          "media_key": "13_2121906972505387008",
+          "start": 6,
+          "url": "https://t.co/xoeBAVEts5"
+        },
+        {
+          "display_url": "x.com/lumigj02/statu…",
+          "end": 53,
+          "expanded_url": "https://twitter.com/lumigj02/status/2121875878619791628",
+          "start": 30,
+          "url": "https://t.co/FhB865gFYf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121907032647417926",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2121906972505387008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121875878619791628",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "小德的也有 https://t.co/xoeBAVEts5 https://t.co/FhB865gFYf"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5933,
+        "height": 1920,
+        "media_key": "13_2121906972505387008",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121906972505387008/img/vEou2sy2jGyDtM0y.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121906972505387008/vid/avc1/720x1280/PavDycQxPd5ls9gk.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121906972505387008/vid/avc1/320x568/eWxbmrbvRfp9S7tz.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121906972505387008/vid/avc1/1080x1920/e7GvdTkkWVFeixho.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121906972505387008/vid/avc1/480x852/mg97nMbihys8MNkq.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121906972505387008/pl/jjzy5yEz0w7v75fu.m3u8"
+          }
+        ],
+        "width": 1080
+      },
+      {
+        "duration_ms": 6933,
+        "height": 1920,
+        "media_key": "13_2121875756368396288",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121875756368396288/img/yHBsnPy4loXSdXga.jpg",
+        "public_metrics": {
+          "view_count": 224
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121875756368396288/vid/avc1/320x568/4A6CQ1XdcGiMWnQc.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121875756368396288/vid/avc1/720x1280/NJapDaVPEwJ9l-zW.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121875756368396288/vid/avc1/480x852/6YD-9opyHe4E6m0b.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121875756368396288/pl/CaFXkA5vDeSzcke-.m3u8"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121875756368396288/vid/avc1/1080x1920/cAVGNWBlCcgP_ZYe.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121906972505387008"
+          ]
+        },
+        "author_id": "1552918719440924672",
+        "conversation_id": "2121907032647417926",
+        "created_at": "2026-11-15T10:03:54.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T11:03:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121907032647417926"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xoeBAVEts5",
+              "end": 29,
+              "expanded_url": "https://x.com/lumigj02/status/2121907032647417926/video/1",
+              "media_key": "13_2121906972505387008",
+              "start": 6,
+              "url": "https://t.co/xoeBAVEts5"
+            },
+            {
+              "display_url": "x.com/lumigj02/statu…",
+              "end": 53,
+              "expanded_url": "https://twitter.com/lumigj02/status/2121875878619791628",
+              "start": 30,
+              "url": "https://t.co/FhB865gFYf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121907032647417926",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2121906972505387008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121875878619791628",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "小德的也有 https://t.co/xoeBAVEts5 https://t.co/FhB865gFYf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121875756368396288"
+          ]
+        },
+        "author_id": "1552918719440924672",
+        "conversation_id": "2121875878619791628",
+        "created_at": "2026-11-15T08:00:06.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T09:00:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121875878619791628"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PoHwm7q8cE",
+              "end": 30,
+              "expanded_url": "https://x.com/lumigj02/status/2121875878619791628/video/1",
+              "media_key": "13_2121875756368396288",
+              "start": 7,
+              "url": "https://t.co/PoHwm7q8cE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121875878619791628",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121875756368396288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 593,
+          "like_count": 24,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "痛车传统艺能 https://t.co/PoHwm7q8cE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "家养猫 @leetfs1\n姐姐 @hoshi_Asuka0089 狗恒 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 4,
+                "username": "leetfs1"
+              },
+              {
+                "end": 32,
+                "start": 16,
+                "username": "hoshi_Asuka0089"
+              },
+              {
+                "end": 47,
+                "start": 36,
+                "username": "xiaoheng22"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/MaoJuanQAQ",
+                "end": 23,
+                "expanded_url": "http://t.me/MaoJuanQAQ",
+                "start": 0,
+                "url": "https://t.co/5CRM9NKEu6"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "location": "🍥:联系(尽量tg,推上私信不推送通知)→",
+        "most_recent_tweet_id": "2121907032647417926",
+        "name": "猫卷🏳️‍⚧️｜Lee世界第一可爱！",
+        "pinned_tweet_id": "2113803741560483937",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120794875071533056/urY69Aer_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4667,
+          "following_count": 848,
+          "like_count": 4761,
+          "listed_count": 8,
+          "media_count": 265,
+          "tweet_count": 2145
+        },
+        "url": "https://t.co/5CRM9NKEu6",
+        "username": "lumigj02",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
